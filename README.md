@@ -22,7 +22,7 @@
 
 ## Скачать
 
-**[ShizoDS118 5.0 · офлайн-установщик для Windows 10/11 x64](https://github.com/cheatty/ShizoDS118/releases/download/v5.0.0/ShizoDS118-5.0-Setup-Offline.exe)**
+**[ShizoDS118 5.0 · офлайн-установщик для Windows 10/11 x64](https://github.com/cheatty/ShizoDS118/releases/download/v5.0.0/ShizoDS118-5.0.0-Setup-Offline.exe)**
 
 **[ShizoDS118 1.1 Preview · APK для Android 13+](https://github.com/cheatty/ShizoDS118/releases/download/android-v1.1.0-preview/ShizoDS118-Android-1.1-Preview.apk)** · [Что нового в Android-релизе](https://github.com/cheatty/ShizoDS118/releases/tag/android-v1.1.0-preview)
 
