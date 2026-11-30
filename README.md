@@ -22,11 +22,11 @@
 
 ## Скачать
 
-**[ShizoDS118 4.4 Preview · офлайн-установщик для Windows x64](https://github.com/cheatty/ShizoDS118/releases/download/v4.4.0-preview/ShizoDS118-4.4-Preview-Setup-Offline.exe)**
+**[ShizoDS118 5.0 · офлайн-установщик для Windows 10/11 x64](https://github.com/cheatty/ShizoDS118/releases/download/v5.0.0/ShizoDS118-5.0-Setup-Offline.exe)**
 
 **[ShizoDS118 1.1 Preview · APK для Android 13+](https://github.com/cheatty/ShizoDS118/releases/download/android-v1.1.0-preview/ShizoDS118-Android-1.1-Preview.apk)** · [Что нового в Android-релизе](https://github.com/cheatty/ShizoDS118/releases/tag/android-v1.1.0-preview)
 
-[Что добавлено в версии 4.4](https://github.com/cheatty/ShizoDS118/releases/tag/v4.4.0-preview)
+[Что добавлено в версии 5.0](https://github.com/cheatty/ShizoDS118/releases/tag/v5.0.0)
 
 Перед обновлением выйди из старой версии через трей. После установки открой **Импорт**, выбери свой файл AmneziaWG **.conf** или вставь его текст. В том же окне есть **КФГ от Чипика · @chipikVPNbot**. Для запуска VPN нужен действующий профиль. [Открыть бота в Telegram](https://t.me/chipikVPNbot)
 
@@ -45,7 +45,9 @@
 - **Active Connections.** Процессы, IP, порты и найденные домены. Метка **≈** означает возможное имя по DNS-кэшу. Доступен фильтр по добавленным приложениям.
 - **Логи.** Журналы AmneziaGeo, DNS и маршрутов с поиском.
 - **Трей и автозапуск.** Статус VPN и пинг в трее. В настройках можно включить запуск клиента и подключение выбранного профиля при входе в Windows.
-- **Темы.** DSbm, AURORA, OCEAN, EMERALD, SAKURA, SUNSET и редактор своей палитры.
+- **Обновления.** Клиент проверяет GitHub Releases, показывает баннер и уведомление в трее, проверяет SHA-256 установщика и обновляется с сохранением профилей, маршрутов, тем и счётчиков.
+- **Обратная связь.** В настройках можно открыть @chipikVPNbot и скопировать диагностический отчёт без ключей AmneziaWG.
+- **Темы.** DSbm, AURORA, OCEAN, EMERALD, SAKURA, SUNSET и редактор своей палитры. Своя фотография, ротация и визуальные настройки фона работают во всех темах.
 
 | Active Connections | Логи |
 |:--:|:--:|
@@ -72,6 +74,6 @@
 
 </details>
 
-## Движок и режим Preview
+## Движок и проверка
 
-ShizoDS118 использует AmneziaGeo 1.11.3.0. Сборка Preview прошла проверку установки, сохранения правил и счётчика и чтения локальных соединений. Сквозная проверка внешнего трафика VPN и DIRECT остаётся отдельной задачей. [Движок AmneziaGeo и его лицензия](https://github.com/bor-project/amneziageo)
+ShizoDS118 использует AmneziaGeo 1.11.3.0. Сборка 5.0 проверена на установку, сохранение правил и счётчика, чтение локальных соединений, выбор Windows-релиза и целостность офлайн-пакета. [Движок AmneziaGeo и его лицензия](https://github.com/bor-project/amneziageo)
