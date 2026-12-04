@@ -22,13 +22,18 @@
 
 ## Скачать
 
-**[ShizoDS118 5.0.1 · офлайн-установщик для Windows 10/11 x64](https://github.com/cheatty/ShizoDS118/releases/download/v5.0.1/ShizoDS118-5.0.1-Setup-Offline.exe)**
+**ShizoDS118 6.0.0 · VLESS + REALITY**
 
-**[ShizoDS118 1.1 Preview · APK для Android 13+](https://github.com/cheatty/ShizoDS118/releases/download/android-v1.1.0-preview/ShizoDS118-Android-1.1-Preview.apk)** · [Что нового в Android-релизе](https://github.com/cheatty/ShizoDS118/releases/tag/android-v1.1.0-preview)
+- [Windows 10/11 x64 — установщик](https://github.com/cheatty/ShizoDS118/releases/download/v6.0.0/ShizoDS118-6.0.0-windows-x64-Setup.exe)
+- [Android — APK (universal)](https://github.com/cheatty/ShizoDS118/releases/download/v6.0.0/ShizoDS118-6.0.0-android-universal.apk)
+- [Android — APK (arm64)](https://github.com/cheatty/ShizoDS118/releases/download/v6.0.0/ShizoDS118-6.0.0-android-arm64.apk)
+- [Все файлы и SHA-256](https://github.com/cheatty/ShizoDS118/releases/tag/v6.0.0)
 
-[Что исправлено в версии 5.0.1](https://github.com/cheatty/ShizoDS118/releases/tag/v5.0.1)
+Серверы CHIPIK уже внутри. Подписка обновляется сама из GitHub и зеркал: если сервер перестал работать, достаточно обновить файл подписки — приложение подхватит его при следующем запуске или по расписанию.
 
-Перед обновлением выйди из старой версии через трей. После установки открой **Импорт**, выбери свой файл AmneziaWG **.conf** или вставь его текст. В том же окне есть **КФГ от Чипика · @chipikVPNbot**. Для запуска VPN нужен действующий профиль. [Открыть бота в Telegram](https://t.me/chipikVPNbot)
+Импорт: **меню → Импорт из файла**, ссылка `vless://`, либо кнопка из @chipikVPNbot, которая открывает приложение с готовым конфигом.
+
+Старые профили AmneziaWG (`.conf`, awg1/awg2) и MTProto-прокси продолжают работать. Архивные версии: [5.0.1 для Windows](https://github.com/cheatty/ShizoDS118/releases/tag/v5.0.1), [Android 1.1 Preview](https://github.com/cheatty/ShizoDS118/releases/tag/android-v1.1.0-preview).
 
 ## DSbm
 
