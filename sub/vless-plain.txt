@@ -1,0 +1,4 @@
+vless://8eb28f83-6998-433a-aec1-760a01dab8dd@216.57.107.183:2053?encryption=none&security=reality&sni=www.microsoft.com&fp=chrome&pbk=pyH0aHX5LBpeYlxFgzqDIPvEG3y8Vob4bDFltwJH2VQ&sid=53414131e8bb6944&type=tcp&headerType=none#CHIPIK-2053
+vless://8eb28f83-6998-433a-aec1-760a01dab8dd@216.57.107.183:2087?encryption=none&security=reality&sni=www.microsoft.com&fp=chrome&pbk=pyH0aHX5LBpeYlxFgzqDIPvEG3y8Vob4bDFltwJH2VQ&sid=53414131e8bb6944&type=tcp&headerType=none#CHIPIK-2087
+vless://8eb28f83-6998-433a-aec1-760a01dab8dd@216.57.107.183:2096?encryption=none&security=reality&sni=www.microsoft.com&fp=chrome&pbk=pyH0aHX5LBpeYlxFgzqDIPvEG3y8Vob4bDFltwJH2VQ&sid=53414131e8bb6944&type=tcp&headerType=none#CHIPIK-2096
+vless://8eb28f83-6998-433a-aec1-760a01dab8dd@80.247.212.236:2053?encryption=none&security=reality&sni=www.microsoft.com&fp=chrome&pbk=pyH0aHX5LBpeYlxFgzqDIPvEG3y8Vob4bDFltwJH2VQ&sid=53414131e8bb6944&type=tcp&headerType=none#CHIPIK-direct
