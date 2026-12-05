@@ -1,0 +1,4 @@
+
+# Local build trees (binaries live in GitHub Releases)
+clients/
+release/
