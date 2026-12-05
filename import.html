@@ -58,8 +58,8 @@
   open.href = deep;
   copy.classList.remove('hidden');
   msg.textContent = isWindows
-    ? 'Нажми «Открыть в ShizoDS118» и разреши запуск приложения.'
-    : 'Нажми кнопку — приложение импортирует конфиг автоматически.';
+    ? 'Открываю ShizoDS118 и передаю профиль на импорт.'
+    : 'Открываю приложение и импортирую профиль автоматически.';
   hint.textContent = 'Если приложение не открылось: скопируй ссылку и вставь её в ShizoDS118 → Импорт из файла.';
 
   copy.addEventListener('click', async () => {
@@ -71,9 +71,9 @@
     }
   });
 
-  if (!isWindows) {
-    setTimeout(() => { location.href = deep; }, 450);
-  }
+  // Try the native handler on both desktop and mobile. The visible button and
+  // copy fallback remain available when a browser blocks custom schemes.
+  setTimeout(() => { location.href = deep; }, 450);
 })();
 </script>
 </body>
